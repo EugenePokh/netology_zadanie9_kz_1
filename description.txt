@@ -1,0 +1,9 @@
+﻿Задание
+Решить задачу детекции на основе SSD для датасета^
+https://github.com/Shenggan/BCCD_Dataset
+
+Реализацию SSD можно подглядеть тут:
+https://github.com/sgrvinod/a-PyTorch-Tutorial-to-Object-Detection
+
+Cтатья по SSD:
+https://d2l.ai/chapter_computer-vision/ssd.html
